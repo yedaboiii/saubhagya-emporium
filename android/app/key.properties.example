@@ -1,0 +1,5 @@
+# Copy to android/app/key.properties (NEVER commit key.properties or *.jks)
+storeFile=kaveri-release.jks
+storePassword=CHANGE_ME_STRONG_STORE_PASSWORD
+keyAlias=kaveri-key
+keyPassword=CHANGE_ME_STRONG_KEY_PASSWORD

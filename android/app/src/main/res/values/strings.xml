@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KAVERI Sarees</string>
+    <string name="title_activity_main">KAVERI Sarees</string>
+    <string name="package_name">in.kaverisarees.showroom</string>
+    <string name="custom_url_scheme">kaveri</string>
+</resources>
