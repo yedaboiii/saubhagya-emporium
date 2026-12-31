@@ -49,7 +49,7 @@ export function Footer() {
           <div>
             <h4>Patron Desk</h4>
             <ul className="footer-links">
-              <li><Link to="/gold-scheme">Trousseau Savings 11+1</Link></li>
+              <li></li>
               <li><Link to="/lookbook">Draped in Light Lookbook</Link></li>
               <li>
                 <button

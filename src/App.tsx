@@ -14,7 +14,6 @@ import { initNativeShell } from './lib/capacitor';
 import { AccountPage } from './pages/AccountPage';
 import { AdminPage } from './pages/AdminPage';
 import { CollectionsPage } from './pages/CollectionsPage';
-import { GoldSchemePage } from './pages/GoldSchemePage';
 import { HomePage } from './pages/HomePage';
 import { BridalPage, LookbookPage } from './pages/LookbookBridalPages';
 import { ProductDetailPage } from './pages/ProductDetailPage';
@@ -43,7 +42,6 @@ function Shell() {
           <Route path="/product/:slug" element={<ProductDetailPage />} />
           <Route path="/lookbook" element={<LookbookPage />} />
           <Route path="/bridal" element={<BridalPage />} />
-          <Route path="/gold-scheme" element={<GoldSchemePage />} />
           <Route path="/account" element={<AccountPage />} />
           <Route path="/admin" element={<AdminPage />} />
           <Route path="*" element={<HomePage />} />
